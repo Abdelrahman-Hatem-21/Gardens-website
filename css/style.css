@@ -100,7 +100,10 @@ a{
 
 
 header{
-     background-image: url(/imges/Image\ Placeholder.png);
+     background-image: url(../imges/Image\ Placeholder.png);
+     /* background-image: url("images/Image Placeholder.png"); */
+/* background-image: url("../images/image-placeholder.png"); */
+
      background-repeat: no-repeat;
      background-size: cover;
 }
